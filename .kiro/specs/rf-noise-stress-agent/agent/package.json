@@ -1,0 +1,19 @@
+{
+  "name": "rf-noise-stress-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RF Noise Stress Agent - Kiro-native hybrid capability for RF desense investigation",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "fast-check": "^3.23.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

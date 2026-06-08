@@ -1,0 +1,9 @@
+# Node / build artifacts (platform-specific; reinstall on each host)
+node_modules/
+dist/
+coverage/
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db
